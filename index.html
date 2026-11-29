@@ -161,7 +161,15 @@
           <zero-md src="Шпаргалка по SQL.md"></zero-md>
         </div>
       </section>
-        
+      <section class="cheatsheet" aria-expanded="false">
+        <button class="cheatsheet__header" aria-controls="cs3" aria-expanded="false">
+          <h2 class="cheatsheet__title">Заголовок</h2>
+          <span class="cheatsheet__toggle" aria-hidden="true">+</span>
+        </button>
+        <div id="cs3" class="cheatsheet__content hidden" role="region" aria-labelledby="cs3-title">
+          <zero-md src="console.md"></zero-md>
+        </div>
+      </section>
       <!-- Добавляйте новые шпаргалки по аналогии:
       <section class="cheatsheet" aria-expanded="false">
         <button class="cheatsheet__header" aria-controls="cs3" aria-expanded="false">
