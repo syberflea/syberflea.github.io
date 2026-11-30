@@ -14,10 +14,14 @@ C-u cut from the line start
 C-k cut to the line end  
 M-d cut word after, forward  
 C-w cut word before, back  
+
+## Edit  
 C-y past  
 M-y past the second  
 C-M-y   past first arg prev cmd  
 M-./_   past last arg prev cmd  
+C-v вставить в командную строку следующий за ней символ, не воспринимая его как специальный  
+C-x C-e – редактировать в $EDITOR
 
 ## History  
 C-p prev cmd  
@@ -34,4 +38,10 @@ M-? list all possible completions
 M-* insert all possible completions  
 
 C-m Enter (C-j)  
-C-_ Откатить изменения M-r C-S-_  
+C-_ Откатить изменения M-r C-S-_  или Ctrl-x Ctrl-u  
+
+Ctrl-x ~ – покажет список имен пользователей, начинающихся с набранных символов, а дополнить комбинацией Esc-~  
+Ctrl-x @ – список имен машин (согласно /etc/hosts), начинающихся с набранных символов, а дополнить – Esc-@  
+Ctrl-x $ – список имен переменных, заданных в этой сессии (можно их также посмотреть командой set), а дополнить – Esc-$  
+Ctrl-x ! – список команд (согласно доступных: $PATH, alias, функций, встроенных команд), а дополнить – Esc-!  
+Ctrl-x / – список имен файлов, а дополнить – Esc-/  
